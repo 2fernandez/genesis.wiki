@@ -1,4 +1,4 @@
-When required to set up a component use the following metrics
+When required to set up a component, use the following metrics
 
 ## States
 
