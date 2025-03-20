@@ -1,33 +1,33 @@
 # Atoms (Basic UI Elements)
 Atoms are the fundamental building blocks of a design system. They include:
 
-> # Typography
-Font families (Primary, Secondary)
-Headings (H1, H2, H3, etc.)
-Bod
+1. - [ ]  Typography
+1. - [ ]  Font families (Primary, Secondary) 
+1. - [ ] Headings (H1, H2, H3, etc.) - [ ]  
+1. - [ ] Body text (Paragraphs, Captions) - [ ] 
+1. - [ ] Line height, letter spacing - [ ]
 
-----
+## Colors
 
-y text (Paragraphs, Captions)
-Line height, letter spacing
-Colors
-Primary & Secondary colors
-Neutral palette (Greys, Whites, Blacks)
-Accent colors
-Status colors (Success, Warning, Error, Info)
-Icons
-System icons (Navigation, Actions, Status)
-Social media icons
-File-type icons
-Spacing & Grid
-Spacing scale (4px, 8px, 16px, etc.)
-Grid system (12-column, 8pt grid)
-Breakpoints (Mobile, Tablet, Desktop)
+1. - [ ] Primary 
+1. - [ ] Secondary
+1. - [ ] Utility (Greys, Whites, Blacks,Success, Warning, Error, Info)
+
+## Icons
+1. Icons Outline
+1. Icons Solid
+
+Spacing
+1. Page Padding
+
 Buttons
-Primary, Secondary, Tertiary buttons
-Icon buttons
-Floating Action Button (FAB)
-Disabled, Hover, Active states
+1. Primary
+1. Secondary
+1. Icon buttons
+
+
+
+
 Forms & Inputs
 Text fields (Single-line, Multi-line)
 Dropdowns & Select menus
