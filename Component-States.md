@@ -1,7 +1,17 @@
-Most items should have the following states
+When required to set up a component use the following metrics
+
+## States
 
 1. Default
 1. Hover
 1. Active
 1. Disabled
 1. Focus
+
+
+## Sizes
+
+1. S - Small
+1. M - Medium
+1. L - Large
+1. XL - extra large
