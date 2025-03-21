@@ -1,4 +1,5 @@
-# A Modern Design System Built for Scalability & Consistency
+A Modern Design System Built for Scalability & Consistency.
+
 Genesis UI is a comprehensive design system in Figma that empowers designers and developers to create cohesive, scalable, and visually consistent user interfaces.
 
 
