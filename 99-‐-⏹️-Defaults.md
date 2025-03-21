@@ -9,7 +9,7 @@ When required to set up a component, use the following metrics
 1. Focus
 
 
-## Sizes
+## Sizes labels
 
 1. S - Small
 1. M - Medium
