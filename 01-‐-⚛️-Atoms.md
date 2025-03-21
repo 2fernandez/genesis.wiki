@@ -5,9 +5,14 @@ Atoms are the fundamental building blocks of a design system. They include:
 1. Primary
 1. Secondary
 
-1. Headings (H1, H2, H3, etc.)
-1. Body text (Paragraphs, Captions)
-1. Line height, letter spacing
+## Headings
+1. Title
+1. H1
+1. H2
+1. H3
+1. H4
+1. H5
+1. Body text
 
 ## Colors
 
