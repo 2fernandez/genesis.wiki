@@ -3,7 +3,7 @@ Genesis UI is a comprehensive design system in Figma that empowers designers and
 
 
 ## Why Genesis UI?
-Genesis UI is built on the Atomic Design System, a methodology that structures UI components into five clear levels:
+Genesis UI is built on the [Atomic design](https://atomicdesign.bradfrost.com/chapter-2/), a methodology that structures UI components into five clear levels:
 
 ⚛️ Atoms – The smallest building blocks (buttons, colors, typography).
 
