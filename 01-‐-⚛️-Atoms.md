@@ -1,4 +1,4 @@
-Atoms are the fundamental building blocks of a design system. They include:
+Atoms are the fundamental building blocks of a design system.
 
 ## Typography
 ### Font families 
