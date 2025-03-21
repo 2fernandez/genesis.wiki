@@ -17,6 +17,3 @@ Genesis UI is built on the [Atomic design](https://atomicdesign.bradfrost.com/ch
 
 
 This approach ensures consistency, reusability, and efficiency in UI/UX design. Whether you're designing a new product or maintaining an existing one, Genesis UI provides a strong foundation to build upon.
-
-## Explore Genesis UI
-Start designing with Genesis UI and experience the power of structured design!
