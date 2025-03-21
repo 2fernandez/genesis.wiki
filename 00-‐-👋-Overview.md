@@ -1,6 +1,8 @@
 A Modern Design System Built for Scalability & Consistency.
 
-Genesis UI is a comprehensive design system in Figma that empowers designers and developers to create cohesive, scalable, and visually consistent user interfaces.
+Genesis UI is a comprehensive design system in Figma that empowers designers and developers to create cohesive, scalable, and visually consistent user interfaces. 
+
+🔗 [Click here](https://www.figma.com/design/Zr3E6bU91zcq5bi21aAMxh/Genesis-UI?node-id=1-6&t=fwfLKcg7TqUSbq5m-1) to view the Figma File.
 
 
 ## Why Genesis UI?
