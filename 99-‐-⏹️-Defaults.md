@@ -15,7 +15,7 @@ When required to set up a component, use the following metrics
 1. M - Medium
 1. L - Large
 1. XL - extra large
-
+1. XXL - extra large
 
 ## Text specific
 
