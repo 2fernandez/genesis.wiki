@@ -1,20 +1,23 @@
 Atoms are the fundamental building blocks of a design system.
 
-## Typography
+## 🅰 Typography
 ### Font families 
 1. Primary
 1. Secondary
 
-## Headings
+### Headings
 1. Title
 1. H1
 1. H2
 1. H3
 1. H4
 1. H5
-1. Body text
 
-## Colors
+### Body
+1. Body
+1. Footnote
+
+## 🎨 Colors
 
 1. Primary 
 1. Secondary
