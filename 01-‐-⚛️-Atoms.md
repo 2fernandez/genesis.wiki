@@ -30,6 +30,12 @@ Atoms are the fundamental building blocks of a design system.
 ## Spacing
 1. Page Padding
 
+## Breakpoints
+1. Desktop (1728px)
+1. iPad (834px)
+1. iPhone (440px)
+
+
 ## Buttons
 1. Primary
 1. Secondary
