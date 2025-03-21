@@ -1,7 +1,6 @@
-# Atoms (Basic UI Elements)
 Atoms are the fundamental building blocks of a design system. They include:
 
-1. Typography
+## Typography
 1. Font families (Primary, Secondary) 
 1. Headings (H1, H2, H3, etc.)
 1. Body text (Paragraphs, Captions)
