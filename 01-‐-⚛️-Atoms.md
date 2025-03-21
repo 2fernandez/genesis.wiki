@@ -1,7 +1,7 @@
 Atoms are the fundamental building blocks of a design system.
 
 ## Typography
-### Font families 
+### Font family
 1. Primary
 1. Secondary
 
