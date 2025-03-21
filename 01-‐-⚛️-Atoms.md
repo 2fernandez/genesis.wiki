@@ -1,7 +1,10 @@
 Atoms are the fundamental building blocks of a design system. They include:
 
 ## Typography
-1. Font families (Primary, Secondary) 
+### Font families 
+1. Primary
+1. Secondary
+
 1. Headings (H1, H2, H3, etc.)
 1. Body text (Paragraphs, Captions)
 1. Line height, letter spacing
